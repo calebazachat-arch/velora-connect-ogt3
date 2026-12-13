@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Velora Connect — Connect. Share. Express.</title>
+  <meta name="description" content="Velora Connect is a premium, consent-first way to share your social handles and media with the Velora Connect team. Connect. Share. Express.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Velora Connect — Connect. Share. Express.">
+  <meta property="og:description" content="A premium, consent-first way to share your social handles and media.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="/" aria-label="Velora Connect home">
+        <span class="monogram" aria-hidden="true">V</span>
+        <span class="wordmark-text">
+          <span class="wordmark-name">Velora</span>
+          <span class="wordmark-sub">Connect</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-hide" href="#how">How it works</a>
+        <a class="nav-hide" href="/privacy">Privacy</a>
+        <a class="btn btn-gold btn-sm" href="#submit">Share with us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <span class="eyebrow">Premium social connection</span>
+        <h1 id="hero-title">Your presence, <em>shared</em> on your terms.</h1>
+        <p class="tagline">Connect<span aria-hidden="true">·</span>Share<span aria-hidden="true">·</span>Express</p>
+        <p class="lede">Velora Connect is a simple, voluntary way to introduce yourself to the Velora Connect team: share the public social handles you want us to see, and — if you like — a photo or video that represents you.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#submit">Start your submission</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <div class="hero-rule" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">How it works</span>
+          <h2 id="how-title">Three quiet steps</h2>
+          <p>No account. No login. Nothing collected in the background. You decide exactly what to share.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Connect</h3>
+            <p>Tell us your display name and the public usernames you'd like to share — Instagram, Facebook, TikTok, Snapchat or WhatsApp. Every field beyond your name is optional.</p>
+          </article>
+          <article class="card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Share</h3>
+            <p>Optionally add one photo or short video. Only upload content you own and are comfortable with the site owner seeing.</p>
+          </article>
+          <article class="card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Express</h3>
+            <p>Confirm your consent and send. Your submission goes privately to the Velora Connect site owner — it is never published on this site.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="promise-title">
+      <div class="narrow">
+        <div class="promise" role="note">
+          <h2 id="promise-title">Our security promise</h2>
+          <p><strong>Velora Connect will never ask for your passwords, verification codes, recovery codes, or login credentials</strong> — not on this site, not by email, and not by message.</p>
+          <ul>
+            <li>We only ask for public usernames (handles), never account access.</li>
+            <li>We never show a login screen for Instagram, Facebook, TikTok, Snapchat, WhatsApp or any other service.</li>
+            <li>If anyone claiming to be Velora Connect asks for a code or password, it isn't us — don't share it.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="submit" aria-labelledby="submit-title">
+      <div class="narrow">
+        <div class="section-head">
+          <span class="kicker">Voluntary submission</span>
+          <h2 id="submit-title">Share with Velora Connect</h2>
+          <p>Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required. Everything you send is shared with the site owner of Velora Connect.</p>
+        </div>
+
+        <div class="form-shell">
+          <form id="velora-form" name="velora-submission" method="POST" action="/success"
+                enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="subject" value="New Velora Connect submission (%{submissionId})">
+
+            <p class="hp-field" aria-hidden="true">
+              <label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            </p>
+
+            <fieldset>
+              <legend>About you</legend>
+              <p class="legend-note">How you'd like to be known.</p>
+
+              <div class="field">
+                <label for="display_name">Display name<span class="req" aria-hidden="true">*</span></label>
+                <input id="display_name" name="display_name" type="text" required maxlength="60"
+                       autocomplete="nickname" aria-describedby="display_name-hint display_name-error">
+                <span class="hint" id="display_name-hint">A first name, nickname or creator name. 2–60 characters.</span>
+                <div class="error-msg" id="display_name-error" role="alert"></div>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="opt">(optional)</span></label>
+                <input id="email" name="email" type="email" maxlength="120" autocomplete="email" inputmode="email"
+                       aria-describedby="email-hint email-error">
+                <span class="hint" id="email-hint">Only if you'd like the site owner to be able to reply to you.</span>
+                <div class="error-msg" id="email-error" role="alert"></div>
+              </div>
+            </fieldset>
+
+            <fieldset aria-describedby="handles-note">
+              <legend>Your social handles</legend>
+              <p class="legend-note" id="handles-note">Public usernames only — never a password or code. Please share at least one handle or a WhatsApp number.</p>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="instagram">Instagram <span class="opt">(optional)</span></label>
+                  <div class="handle-input"><span class="prefix" aria-hidden="true">@</span>
+                    <input id="instagram" name="instagram" type="text" maxlength="40" autocapitalize="off" autocomplete="off" spellcheck="false"
+                           aria-describedby="instagram-error" data-handle></div>
+                  <div class="error-msg" id="instagram-error" role="alert"></div>
+                </div>
+                <div class="field">
+                  <label for="facebook">Facebook <span class="opt">(optional)</span></label>
+                  <div class="handle-input"><span class="prefix" aria-hidden="true">@</span>
+                    <input id="facebook" name="facebook" type="text" maxlength="60" autocapitalize="off" autocomplete="off" spellcheck="false"
+                           aria-describedby="facebook-error" data-handle></div>
+                  <div class="error-msg" id="facebook-error" role="alert"></div>
+                </div>
+                <div class="field">
+                  <label for="tiktok">TikTok <span class="opt">(optional)</span></label>
+                  <div class="handle-input"><span class="prefix" aria-hidden="true">@</span>
+                    <input id="tiktok" name="tiktok" type="text" maxlength="40" autocapitalize="off" autocomplete="off" spellcheck="false"
+                           aria-describedby="tiktok-error" data-handle></div>
+                  <div class="error-msg" id="tiktok-error" role="alert"></div>
+                </div>
+                <div class="field">
+                  <label for="snapchat">Snapchat <span class="opt">(optional)</span></label>
+                  <div class="handle-input"><span class="prefix" aria-hidden="true">@</span>
+                    <input id="snapchat" name="snapchat" type="text" maxlength="40" autocapitalize="off" autocomplete="off" spellcheck="false"
+                           aria-describedby="snapchat-error" data-handle></div>
+                  <div class="error-msg" id="snapchat-error" role="alert"></div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="whatsapp">WhatsApp contact number <span class="opt">(optional)</span></label>
+                <input id="whatsapp" name="whatsapp" type="tel" maxlength="20" autocomplete="tel" inputmode="tel"
+                       placeholder="+1 555 123 4567" aria-describedby="whatsapp-hint whatsapp-error">
+                <span class="hint" id="whatsapp-hint">Include your country code. We will never ask you for a WhatsApp verification code.</span>
+                <div class="error-msg" id="whatsapp-error" role="alert"></div>
+              </div>
+              <div class="error-msg" id="handles-error" role="alert"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Express yourself</legend>
+              <p class="legend-note">Entirely optional.</p>
+
+              <div class="field">
+                <label for="message">A short note <span class="opt">(optional)</span></label>
+                <textarea id="message" name="message" maxlength="600" aria-describedby="message-hint"></textarea>
+                <span class="hint" id="message-hint">Up to 600 characters. Please don't include passwords or codes.</span>
+              </div>
+
+              <div class="field">
+                <span class="label" id="media-label">Photo or video <span class="opt">(optional)</span></span>
+                <label class="file-drop" for="media">
+                  <strong>Choose a photo or video</strong><br>
+                  <span class="hint">JPG, PNG, WEBP, HEIC, MP4 or MOV · one file · up to 7.5&nbsp;MB</span>
+                  <input id="media" name="media" type="file" accept="image/*,video/*" aria-describedby="media-label media-error">
+                </label>
+                <div class="file-preview" id="media-preview" aria-live="polite"></div>
+                <div class="error-msg" id="media-error" role="alert"></div>
+              </div>
+
+              <div class="notice" role="note">
+                <p><strong>Before uploading:</strong> only share media that you own and that everyone shown has agreed to share.</p>
+                <p>Please do not upload intimate or explicit content unless you are a legal adult where you live and fully comfortable with the site owner receiving it. Never upload content showing anyone under 18.</p>
+              </div>
+
+              <label class="check" for="media_consent" id="media-consent-wrap" hidden>
+                <input id="media_consent" name="media_consent" type="checkbox" value="yes" aria-describedby="media_consent-error">
+                <span>I own this media, everyone shown has agreed to it being shared, and I'm comfortable with the Velora Connect site owner receiving it.<span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <div class="error-msg" id="media_consent-error" role="alert"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Consent</legend>
+              <div class="notice" role="note">
+                <p>Your submission is sent privately to the <strong>site owner of Velora Connect</strong>, who can view everything you provide. It is not published on this website. Read the <a href="/privacy">privacy notice</a> for how your information is handled and how to ask for it to be deleted.</p>
+              </div>
+
+              <label class="check" for="consent">
+                <input id="consent" name="consent" type="checkbox" value="yes" required aria-describedby="consent-error">
+                <span>I'm choosing to share this information voluntarily, I understand it will be shared with the Velora Connect site owner, and I agree to the <a href="/privacy">privacy notice</a>.<span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <div class="error-msg" id="consent-error" role="alert"></div>
+
+              <label class="check" for="no_credentials">
+                <input id="no_credentials" name="no_credentials" type="checkbox" value="yes" required aria-describedby="no_credentials-error">
+                <span>I understand Velora Connect will never ask for my passwords, verification codes, recovery codes or login details, and I have not included any.<span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <div class="error-msg" id="no_credentials-error" role="alert"></div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button class="btn btn-gold" type="submit" id="submit-btn">Send my submission</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <div class="narrow">
+        <div class="section-head">
+          <span class="kicker">Questions</span>
+          <h2 id="faq-title">Good to know</h2>
+        </div>
+        <details>
+          <summary>Who sees my submission?</summary>
+          <p>Only the site owner of Velora Connect, through the private form inbox of the website's hosting provider. Submissions are never displayed publicly on this site.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. There is no login, and we will never ask you to sign in with Instagram, Facebook, TikTok, Snapchat, WhatsApp or anything else.</p>
+        </details>
+        <details>
+          <summary>Is anything collected without me knowing?</summary>
+          <p>No. This site uses no analytics, advertising pixels, tracking cookies or third-party scripts. The only information received is what you type or attach and choose to send.</p>
+        </details>
+        <details>
+          <summary>Can I have my submission deleted?</summary>
+          <p>Yes. Contact the site owner using the details in the <a href="/privacy">privacy notice</a> and ask for your submission to be removed.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Velora Connect · Connect. Share. Express.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/privacy">Privacy notice</a>
+        <a href="/#submit">Submit</a>
+        <a href="/#how">How it works</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
